@@ -1,113 +1,333 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Solstone Residential Management | Strategic Property Oversight</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'solstone-navy': '#001f3f',
-                        'solstone-gold': '#c5a059',
-                        'solstone-cream': '#f9f7f2',
-                    }
-                }
-            }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solstone Residential Management | Realtor Partnership Overview</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            "solstone-navy": "#0B1F33",
+            "solstone-navy-soft": "#16324F",
+            "solstone-gold": "#C5A059",
+            "solstone-gold-dark": "#A8843F",
+            "solstone-cream": "#F8F5EE",
+            "solstone-sand": "#EEE7D9"
+          },
+          fontFamily: {
+            serif: ["Playfair Display", "serif"],
+            sans: ["Inter", "sans-serif"]
+          },
+          boxShadow: {
+            soft: "0 20px 50px rgba(11,31,51,0.08)",
+            card: "0 12px 30px rgba(11,31,51,0.06)"
+          }
         }
-    </script>
-    <style>
-        .paper-texture { background-image: url('https://www.transparenttextures.com/patterns/natural-paper.png'); }
-        .btn-active:active { transform: scale(0.96); }
-    </style>
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .paper-texture {
+      background-image: url('https://www.transparenttextures.com/patterns/natural-paper.png');
+    }
+
+    .gold-divider {
+      background: linear-gradient(to right, transparent, rgba(197,160,89,0.55), transparent);
+    }
+
+    .glass-card {
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+  </style>
 </head>
-<body class="bg-solstone-cream font-['Inter'] text-solstone-navy">
 
-    <header class="bg-white py-10 px-6 border-b-4 border-solstone-gold text-center">
-        <div class="flex justify-center mb-2">
-            <img src="assets/logo.png" alt="Solstone Residential Management" class="h-48 md:h-64 w-auto object-contain">
-        </div>
-        <div class="inline-block px-6 py-2 bg-solstone-cream rounded-full text-[10px] font-bold uppercase tracking-[0.3em] border border-solstone-gold/20">
-            Central Florida | North Georgia Specialists
-        </div>
-    </header>
+<body class="bg-slate-100 text-slate-800">
+  <main class="max-w-7xl mx-auto px-4 py-6 md:py-10">
+    <div class="bg-white border border-slate-200 shadow-soft overflow-hidden rounded-2xl">
 
-    <section class="py-20 px-6 text-center bg-white paper-texture">
-        <div class="max-w-4xl mx-auto">
-            <h2 class="font-['Playfair_Display'] text-4xl md:text-6xl italic text-solstone-gold leading-tight mb-6">
-                Maximizing ROI Through Strategic Property Oversight.
+      <!-- HEADER -->
+      <header class="relative bg-white border-b border-slate-200">
+        <div class="absolute inset-0 bg-gradient-to-br from-white via-white to-solstone-cream/40"></div>
+
+        <div class="relative px-6 md:px-12 pt-10 md:pt-14 pb-10">
+          <div class="flex justify-center mb-4">
+            <img
+              src="assets/logo.png"
+              alt="Solstone Residential Management logo"
+              class="h-40 md:h-52 w-auto object-contain"
+            />
+          </div>
+
+          <div class="flex justify-center">
+            <div class="inline-flex items-center gap-3 px-5 py-2.5 bg-solstone-cream border border-solstone-gold/20 rounded-full text-[11px] md:text-xs font-semibold text-solstone-navy uppercase tracking-[0.18em] text-center">
+              <span>Central Florida</span>
+              <span class="text-solstone-gold">•</span>
+              <span>STR & LTR Specialists</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- HERO -->
+      <section class="relative bg-solstone-cream paper-texture border-b border-slate-200">
+        <div class="max-w-4xl mx-auto px-6 md:px-12 py-14 md:py-20 text-center">
+          <p class="text-[11px] md:text-xs font-semibold uppercase tracking-[0.22em] text-solstone-gold mb-4">
+            Realtor Partnership Overview
+          </p>
+
+          <h1 class="font-serif text-4xl md:text-6xl leading-tight text-solstone-navy">
+            You Close the Deal.
+            <span class="italic text-solstone-gold">We Protect the Investment.</span>
+          </h1>
+
+          <p class="mt-6 md:mt-8 text-base md:text-xl text-solstone-navy/75 max-w-3xl mx-auto leading-relaxed">
+            Solstone helps investor clients succeed after closing through disciplined property operations,
+            strong owner communication, and a dual-path strategy for both short-term and long-term rentals.
+          </p>
+        </div>
+      </section>
+
+      <!-- MAIN GRID -->
+      <section class="grid lg:grid-cols-2">
+        <!-- LEFT -->
+        <div class="px-6 md:px-12 py-12 md:py-14 border-b lg:border-b-0 lg:border-r border-slate-200">
+          <div class="flex items-center gap-4 mb-10">
+            <div class="h-px flex-1 gold-divider"></div>
+            <h2 class="text-sm font-bold uppercase tracking-[0.18em] text-solstone-navy whitespace-nowrap">
+              Why Realtors Partner With Solstone
             </h2>
-            <p class="text-lg md:text-xl text-solstone-navy/80 mb-10 leading-relaxed">
-                High-end residential management driven by technology and operational excellence.
+            <div class="h-px flex-1 gold-divider"></div>
+          </div>
+
+          <div class="space-y-8">
+            <div class="flex gap-5">
+              <div class="text-solstone-gold font-bold text-2xl shrink-0">01</div>
+              <div>
+                <h3 class="font-semibold text-solstone-navy uppercase tracking-wide text-sm">
+                  Client Protection
+                </h3>
+                <p class="mt-2 text-slate-600 leading-relaxed">
+                  We protect your relationship. Your client remains your client for future transactions.
+                  Solstone does not compete in property sales.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex gap-5">
+              <div class="text-solstone-gold font-bold text-2xl shrink-0">02</div>
+              <div>
+                <h3 class="font-semibold text-solstone-navy uppercase tracking-wide text-sm">
+                  Reputation Security
+                </h3>
+                <p class="mt-2 text-slate-600 leading-relaxed">
+                  We maintain professional standards, clear communication, and resale-ready property care,
+                  helping protect the confidence you built with your investor client.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex gap-5">
+              <div class="text-solstone-gold font-bold text-2xl shrink-0">03</div>
+              <div>
+                <h3 class="font-semibold text-solstone-navy uppercase tracking-wide text-sm">
+                  Revenue Opportunity
+                </h3>
+                <p class="mt-2 text-slate-600 leading-relaxed">
+                  You earn a referral bonus while we manage operations, guest issues, vendor coordination,
+                  maintenance oversight, and day-to-day execution.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-10 rounded-xl border border-solstone-gold/20 bg-solstone-cream px-5 py-4">
+            <p class="text-xs md:text-sm font-semibold text-center uppercase tracking-[0.18em] text-solstone-navy">
+              Family-Owned
+              <span class="text-solstone-gold mx-2">•</span>
+              Relationship-Driven
+              <span class="text-solstone-gold mx-2">•</span>
+              Performance-Focused
             </p>
-            <a href="#inquiry" class="btn-active inline-block bg-solstone-gold text-white font-bold py-5 px-10 rounded-sm shadow-xl hover:bg-solstone-navy transition-all uppercase tracking-widest text-sm">
-                Request Portfolio Audit
-            </a>
+          </div>
         </div>
-    </section>
 
-    <section class="grid md:grid-cols-2 bg-white">
-        <div class="p-12 border-b md:border-b-0 md:border-r border-gray-100">
-            <h3 class="font-bold uppercase tracking-widest text-sm mb-6 border-l-4 border-solstone-gold pl-4">Optimized Short-Term (STR)</h3>
-            <ul class="space-y-4 text-sm text-gray-600 list-disc ml-5 marker:text-solstone-gold">
-                <li>Dynamic, AI-powered pricing strategies.</li>
-                <li>Turnover teams focused on 5-star hospitality standards.</li>
-                <li>Real-time owner dashboards for total transparency.</li>
-            </ul>
-        </div>
-        <div class="p-12 bg-solstone-cream/30 paper-texture">
-            <h3 class="font-bold uppercase tracking-widest text-sm mb-6 border-l-4 border-solstone-navy pl-4">Stabilized Long-Term (LTR)</h3>
-            <ul class="space-y-4 text-sm text-gray-600 list-disc ml-5 marker:text-solstone-navy">
-                <li>Rigorous tenant vetting & preventative maintenance.</li>
-                <li>Comprehensive lease & compliance management.</li>
-                <li>Wealth preservation through asset stability.</li>
-            </ul>
-        </div>
-    </section>
+        <!-- RIGHT -->
+        <div class="px-6 md:px-12 py-12 md:py-14 bg-gradient-to-b from-white to-solstone-cream/40">
+          <div class="flex items-center gap-4 mb-10">
+            <div class="h-px flex-1 bg-solstone-navy/15"></div>
+            <h2 class="text-sm font-bold uppercase tracking-[0.18em] text-solstone-navy whitespace-nowrap">
+              STR & LTR Strategy
+            </h2>
+            <div class="h-px flex-1 bg-solstone-navy/15"></div>
+          </div>
 
-    <section class="py-20 px-6 bg-solstone-navy text-white text-center">
-        <h3 class="font-['Playfair_Display'] text-3xl italic text-solstone-gold mb-4">You Close the Deal. We Secure the Legacy.</h3>
-        <p class="max-w-2xl mx-auto mb-10 text-white/70">Our realtor partners receive a <span class="text-solstone-gold font-bold">$500 referral bonus</span> while their clients remain <span class="italic text-white">their</span> clients for all future sales.</p>
-        <div class="bg-white/5 border border-white/10 p-8 rounded-sm inline-block">
-            <p class="text-xs uppercase tracking-widest opacity-60 mb-2">Success Metric</p>
-            <p class="text-2xl font-bold">Reduced Processing Time by 85%</p>
-        </div>
-    </section>
-
-    <section id="inquiry" class="py-20 px-6 bg-white paper-texture">
-        <div class="max-w-2xl mx-auto">
-            <h2 class="text-center font-bold uppercase tracking-widest text-solstone-navy mb-12">Investor Inquiry</h2>
-            <form action="#" method="POST" class="space-y-6">
-                <input type="text" placeholder="Full Name" class="w-full p-4 border border-gray-200 bg-gray-50 focus:border-solstone-gold outline-none transition-all">
-                <input type="email" placeholder="Email Address" class="w-full p-4 border border-gray-200 bg-gray-50 focus:border-solstone-gold outline-none transition-all">
-                
-                <div class="relative">
-                    <select class="w-full p-4 border border-gray-200 bg-gray-50 appearance-none focus:border-solstone-gold outline-none transition-all cursor-pointer">
-                        <option value="">Select Portfolio Size</option>
-                        <option value="1-5">1 - 5 Units</option>
-                        <option value="6-20">6 - 20 Units</option>
-                        <option value="21+">21+ Units</option>
-                    </select>
-                    <div class="absolute right-4 top-5 pointer-events-none text-solstone-gold">▼</div>
+          <div class="space-y-8">
+            <div class="rounded-xl border border-solstone-gold/20 bg-white p-6 shadow-card">
+              <div class="flex items-center gap-4 mb-3">
+                <div class="w-2.5 h-10 bg-solstone-gold rounded-full"></div>
+                <div>
+                  <h3 class="font-semibold text-solstone-navy uppercase tracking-wide text-sm">
+                    Optimized Short-Term Rentals
+                  </h3>
+                  <p class="text-sm italic text-slate-500">Yield maximization through hospitality and data.</p>
                 </div>
+              </div>
 
-                <textarea placeholder="Tell us about your portfolio goals..." rows="4" class="w-full p-4 border border-gray-200 bg-gray-50 focus:border-solstone-gold outline-none transition-all"></textarea>
-                
-                <button type="submit" class="btn-active w-full bg-solstone-navy text-solstone-gold font-bold py-5 uppercase tracking-widest hover:bg-solstone-gold hover:text-white transition-all shadow-lg">
-                    Submit Inquiry
-                </button>
-            </form>
+              <ul class="mt-4 space-y-3 text-slate-700 text-sm md:text-[15px]">
+                <li>• AI-driven pricing aligned with Disney, Universal, events, and seasonality</li>
+                <li>• Automated guest communication and high-touch service systems</li>
+                <li>• Turnover standards focused on strong reviews and repeat bookings</li>
+                <li>• Real-time owner dashboards and transparent reporting</li>
+              </ul>
+            </div>
+
+            <div class="rounded-xl border border-solstone-navy/10 bg-white p-6 shadow-card">
+              <div class="flex items-center gap-4 mb-3">
+                <div class="w-2.5 h-10 bg-solstone-navy rounded-full"></div>
+                <div>
+                  <h3 class="font-semibold text-solstone-navy uppercase tracking-wide text-sm">
+                    Stabilized Long-Term Rentals
+                  </h3>
+                  <p class="text-sm italic text-slate-500">Wealth preservation through stable operations.</p>
+                </div>
+              </div>
+
+              <ul class="mt-4 space-y-3 text-slate-700 text-sm md:text-[15px]">
+                <li>• Rigorous tenant placement and screening</li>
+                <li>• Preventative maintenance and ongoing oversight</li>
+                <li>• Lease administration and compliance management</li>
+                <li>• Long-term income optimization and asset protection</li>
+              </ul>
+            </div>
+          </div>
         </div>
-    </section>
+      </section>
 
-    <footer class="bg-solstone-navy py-12 px-6 text-center border-t border-solstone-gold">
-        <img src="assets/logo.png" alt="Solstone" class="h-24 w-auto mx-auto mb-6 brightness-0 invert">
-        <p class="text-[10px] text-white/40 uppercase tracking-[0.4em] mb-4">Central Florida Management & Logistics</p>
-        <p class="text-solstone-gold text-sm font-bold">(706) 341-1042 | partners@solstonepm.com</p>
-    </footer>
+      <!-- REFERRAL + EXPERIENCE -->
+      <section class="px-6 md:px-12 py-14 border-t border-slate-200 bg-white">
+        <div class="grid xl:grid-cols-[1.05fr_.95fr] gap-10 items-stretch">
+          <div class="rounded-2xl bg-solstone-navy text-white p-8 md:p-10 shadow-soft border-t-4 border-solstone-gold">
+            <p class="text-solstone-gold uppercase tracking-[0.2em] text-xs font-semibold mb-3">
+              Realtor Partner Program
+            </p>
 
+            <div class="flex items-end gap-1">
+              <span class="text-3xl md:text-4xl leading-none text-white/90">$</span>
+              <span class="text-6xl md:text-7xl font-bold tracking-tight leading-none">500</span>
+            </div>
+
+            <p class="mt-3 uppercase tracking-[0.14em] text-sm font-semibold text-white/90">
+              Referral Bonus
+            </p>
+
+            <div class="mt-6 pt-5 border-t border-white/10">
+              <p class="text-sm text-white/70 italic">
+                Paid upon executed management agreement.
+              </p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-solstone-cream/50 p-8 md:p-10">
+            <p class="text-[11px] uppercase tracking-[0.18em] text-solstone-gold font-semibold mb-4">
+              Proven Operating Experience
+            </p>
+
+            <p class="text-solstone-navy leading-relaxed text-base">
+              Backed by the leadership behind
+              <span class="font-semibold italic text-solstone-gold">Harvest Property Management</span> —
+              a firm managing 100+ residential assets in Georgia — Solstone brings structured asset management,
+              technology-driven systems, and Southern hospitality to Central Florida investors.
+            </p>
+
+            <p class="mt-5 text-slate-600 leading-relaxed">
+              We help owners choose the right strategy — STR, LTR, or hybrid —
+              based on performance goals, market conditions, and long-term value creation.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA FOOTER -->
+      <footer class="bg-solstone-navy text-white border-t border-solstone-gold">
+        <div class="max-w-5xl mx-auto px-6 md:px-10 py-14">
+          <div class="text-center">
+            <p class="font-serif text-3xl md:text-4xl italic text-solstone-gold">
+              Let’s Build Long-Term Value Together.
+            </p>
+            <p class="mt-4 text-white/70 max-w-2xl mx-auto leading-relaxed">
+              Whether your client is entering the Orlando market for short-term cash flow or long-term stability,
+              Solstone is built to support the asset after closing.
+            </p>
+          </div>
+
+          <div class="mt-10 grid md:grid-cols-2 gap-4 max-w-3xl mx-auto">
+            <a href="tel:+17063411042"
+               class="group flex items-center justify-center gap-3 rounded-xl bg-solstone-gold hover:bg-white text-white hover:text-solstone-navy font-semibold py-4 px-6 transition-all duration-300 shadow-card">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74A1 1 0 0118 16.847V19a1 1 0 01-1 1h-2C7.82 20 0 12.18 0 2V1a1 1 0 011-1h1z"/>
+              </svg>
+              <span>(706) 341-1042</span>
+            </a>
+
+            <a href="mailto:partners@solstonepm.com"
+               class="group flex items-center justify-center gap-3 rounded-xl bg-white/10 hover:bg-white text-white hover:text-solstone-navy border border-white/15 font-semibold py-4 px-6 transition-all duration-300 shadow-card">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M2.94 5.5A2 2 0 014.5 5h11a2 2 0 011.56.75L10 10.25 2.94 5.5z"/>
+                <path d="M2 6.8V14a2 2 0 002 2h12a2 2 0 002-2V6.8l-7.4 4.9a1 1 0 01-1.1 0L2 6.8z"/>
+              </svg>
+              <span class="truncate">partners@solstonepm.com</span>
+            </a>
+          </div>
+
+          <div class="mt-10 text-center">
+            <button
+              onclick="copyToClipboard('partners@solstonepm.com')"
+              id="copyBtn"
+              class="text-xs uppercase tracking-[0.18em] text-solstone-gold hover:text-white transition-colors underline underline-offset-8"
+            >
+              Click to Copy Email
+            </button>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    async function copyToClipboard(text) {
+      const btn = document.getElementById("copyBtn");
+      const originalText = btn.innerText;
+
+      try {
+        await navigator.clipboard.writeText(text);
+        btn.innerText = "Copied to Clipboard";
+      } catch (err) {
+        const textarea = document.createElement("textarea");
+        textarea.value = text;
+        document.body.appendChild(textarea);
+        textarea.select();
+        document.execCommand("copy");
+        document.body.removeChild(textarea);
+        btn.innerText = "Copied to Clipboard";
+      }
+
+      setTimeout(() => {
+        btn.innerText = originalText;
+      }, 2000);
+    }
+  </script>
 </body>
 </html>
